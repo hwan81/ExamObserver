@@ -4,6 +4,9 @@
 
 ## 아래 주소에서 다운로드하실 수 있습니다.
 https://github.com/hwan81/ExamObserver/releases/tag/v.0.9.0
+(보안경고가 발생하면 **추가정보** 클릭 후 설치하시면됩니다.)
+<img width="300" height="130" alt="image" src="https://github.com/user-attachments/assets/f7dc2a67-7878-433a-b47b-39d35cca6f50" />
+
 
 
 # 실행화면
