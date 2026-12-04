@@ -2,6 +2,14 @@
 
 시험 감독 도우미는 초·중·고 컴퓨터 실습실에서 **교사 PC가 시험 사이트를 배포하고, 학생들의 접속과 시험 창 이탈을 확인**할 수 있게 해 주는 Windows 프로그램입니다. 교사 앱에서 시험을 열고 학생 앱에서 4자리 참가 코드를 입력하면 같은 시험에 접속합니다.
 
+# 실행화면
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/839cf90c-e533-45c9-8502-4a8784efcd7c" />
+<img width="729" height="527" alt="image" src="https://github.com/user-attachments/assets/eca331df-56ec-427d-ab30-f7f82ccb2d77" />
+<img width="1461" height="756" alt="image" src="https://github.com/user-attachments/assets/58b18d8e-5e6d-4ad5-b361-0bb7d13c46f5" />
+<img width="1849" height="783" alt="image" src="https://github.com/user-attachments/assets/5b820337-62de-4668-b684-7a97736bfde9" />
+
+
+
 ## 설치
 
 GitHub 저장소의 **Releases → v0.9.0 → Assets**에서 PC 용도에 맞는 파일을 받으세요. 두 앱 모두 Windows x64용입니다.
@@ -51,18 +59,7 @@ GitHub 저장소의 **Releases → v0.9.0 → Assets**에서 PC 용도에 맞는
 | 종료 로그를 저장하지 못함 | 교사 PC의 문서 폴더에 쓸 수 있는지와 디스크 여유 공간을 확인한 뒤 **로그 저장 다시 시도**를 누릅니다. |
 | 이전 버전의 Windows 키오스크가 계속 실행됨 | 기존에 Shell Launcher 또는 Keyboard Filter를 적용한 PC는 [이전 Windows 키오스크 정책 복구 안내](WINDOWS-KIOSK.md)를 참고하세요. |
 
-## 소스에서 실행하기
 
-Windows에서 Node.js 22 이상을 사용합니다.
-
-```powershell
-npm ci
-npm run teacher
-# 다른 PowerShell 창에서 학생 앱 실행
-npm run student -- --ip=127.0.0.1
-```
-
-Windows 설치 파일을 빌드하려면 `npm run build:teacher`와 `npm run build:student`를 실행하세요. 결과는 각각 `dist/teacher`와 `dist/student`에 생성됩니다.
 
 ## 사용 안내 및 제작자
 
