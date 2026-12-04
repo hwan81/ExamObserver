@@ -2,6 +2,10 @@
 
 시험 감독 도우미는 초·중·고 컴퓨터 실습실에서 **교사 PC가 시험 사이트를 배포하고, 학생들의 접속과 시험 창 이탈을 확인**할 수 있게 해 주는 Windows 프로그램입니다. 교사 앱에서 시험을 열고 학생 앱에서 4자리 참가 코드를 입력하면 같은 시험에 접속합니다.
 
+## 아래 주소에서 다운로드하실 수 있습니다.
+https://github.com/hwan81/ExamObserver/releases/tag/v.0.9.0
+
+
 # 실행화면
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/839cf90c-e533-45c9-8502-4a8784efcd7c" />
 <img width="729" height="527" alt="image" src="https://github.com/user-attachments/assets/eca331df-56ec-427d-ab30-f7f82ccb2d77" />
